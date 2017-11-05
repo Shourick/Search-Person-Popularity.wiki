@@ -2,9 +2,9 @@
 ***
 <table>
   <tr>
-    <td><h2>Метод</h2></td>
-    <td><h2>Действие</h2></td>  
-    <td><h2>Пример</h2></td>
+    <td widtn="5%" align="center"><h2>Метод</h2></td>
+    <td widtn="30%" align="center"><h2>Действие</h2></td>  
+    <td widtn="65%" align="center"><h2>Пример</h2></td>
   </tr>
   <tr>
     <td>GET</td>
@@ -48,7 +48,7 @@
     <td>Получение количества страниц, созданных начиная с даты StartDate по дату EndDate, с упоминанием личности PersonID на сайте SiteID</td>
     <td>
         <em>http://< host >/rank/< PersonID >/< SiteID >/< StartDate >&< EndDate ></em><br>
-        Date: yyyy-mm-dd<br>
+        StartDate, EndDate: yyyy-mm-dd<br>
         возвратит:<br>
         <em>< int:rank ></em>
     </td>
