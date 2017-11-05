@@ -2,58 +2,97 @@
 ***
 <table>
   <tr>
-    <td><h2>Метод</h2></td>
-    <td><h2>Действие</h2></td>  
-    <td><h2>Пример</h2></td>
+    <td align="center" width="5%"><h2>Метод</h2></td>
+    <td align="center" width="30%"><h2>Действие</h2></td>  
+    <td align="center" width="65%"><h2>Пример</h2></td>
   </tr>
   <tr>
     <td>GET</td>
     <td>Получение списка всех Личностей</td>
-    <td>...</td>
+    <td>
+        <em>http://< host >/persons</em><br>
+        возвратит:<br>
+        <em>[< name_1 >, < name_2 >, ..., < name_n >]</em>
+    </td>
   </tr>
   <tr>
     <td>GET</td>
-    <td>Получение списка всех Ключевых слов</td>
-    <td>...</td>
+    <td>Получение имени Личности по ее ID</td>
+    <td>
+        <em>http://< host >/persons/< person_id ></em><br>
+        возвратит:<br>
+        <em>[< name >]</em>
+    </td>
+  </tr>
+  <tr>
+    <td>GET</td>
+    <td>Получение ID Личности по ее Имени</td>
+    <td>
+        <em>http://< host >/persons/< name ></em><br>
+        возвратит:<br>
+        <em>[< ID >]</em>
+    </td>
   </tr>
   <tr>
     <td>GET</td>
     <td>Получение списка всех Сайтов</td>
-    <td>...</td>
+    <td>
+        <em>http://< host >/sites</em><br>
+        возвратит:<br>
+        <em>[< name_1 >, < name_2 >, ..., < name_n >]</em>
+    </td>
   </tr>
   <tr>
     <td>GET</td>
-    <td>Получение списка всех Пользователей</td>
-    <td>...</td>
+    <td>Получение имени Сайта по его ID</td>
+    <td>
+        <em>http://< host >/sites/< ID ></em><br>
+        возвратит:<br>
+        <em>[< name >]</em>
+    </td>
   </tr>
   <tr>
     <td>GET</td>
-    <td>Получение списка всех Админов</td>
-    <td>...</td>
+    <td>Получение списка всех Ключевых слов</td>
+    <td>
+        <em>http://< host >/keywords</em><br>
+        возвратит:<br>
+        <em>{<br>
+          < name_1 >: [< keyword_1_1 >, < keyword_1_2 >, ... , < keyword_1_n >],<br>
+          < name_2 >: [< keyword_2_1 >, < keyword_2_2 >, ... , < keyword_2_n >],<br>
+          ...<br>
+          < name_n >: [< keyword_n_1 >, < keyword_n_2 >, ... , < keyword_n_n >]<br>
+          }</em>
+    </td>
   </tr>
   <tr>
     <td>GET</td>
     <td>Получение списка всех Ключевых слов Личности PersonID</td>
-    <td>...</td>
-  </tr>
-  <tr>
-    <td>GET</td>
-    <td>Получение Личности по ее ID</td>
-    <td>...</td>
-  </tr>
-  <tr>
-    <td>GET</td>
-    <td>Получение Личности по ее Имени</td>
-    <td>...</td>
+    <td>
+        <em>http://< host >//keywords/person/< PersonID ></em><br>
+        возвратит:<br>
+        <em>[< keyword_id_1 >, < keyword_id_2 >, ... , < keyword_id_n >]</em>
+    </td>
   </tr>
   <tr>
     <td>GET</td>
     <td>Получение Ключевого слова по его ID</td>
-    <td>...</td>
+    <td>
+        <em>http://< host >/keywords/< ID ></em><br>
+        возвратит:<br>
+        <em>[< keyword >]</em>
+    </td>
   </tr>
   <tr>
     <td>GET</td>
-    <td>Получение Сайта по его ID</td>
+    <td>Получение списка всех Пользователей</td>
+    <td>
+    ...
+    </td>
+  </tr>
+  <tr>
+    <td>GET</td>
+    <td>Получение списка всех Админов</td>
     <td>...</td>
   </tr>
   <tr>
@@ -67,69 +106,93 @@
     <td>...</td>
   </tr>
   <tr>
-    <td>GET</td>
+    <td>Реализация на клиенте</td>
     <td>Получение количества Личностей в Репозитории</td>
-    <td>...</td>
+    <td>Получаешь список Личностей, а потом вычисляешь его длину</td>
   </tr>
   <tr>
-    <td>GET</td>
+    <td>Реализация на клиенте</td>
     <td>Получение количества Ключевых слов в Репозитории</td>
-    <td>...</td>
+    <td>Получаешь список Ключевых слов, а потом вычисляешь его длину</td>
   </tr>
   <tr>
-    <td>GET</td>
+    <td>Реализация на клиенте</td>
     <td>Получение количества Сайтов в Репозитории</td>
-    <td>...</td>
+    <td>Получаешь список Сайтов, а потом вычисляешь его длину</td>
   </tr>
   <tr>
-    <td>GET</td>
+    <td>Реализация на клиенте</td>
     <td>Получение количества Пользователей в Репозитории</td>
-    <td>...</td>
+    <td>Получаешь список Пользователей, а потом вычисляешь его длину</td>
   </tr>
   <tr>
-    <td>GET</td>
+    <td>Реализация на клиенте</td>
     <td>Получение количества Админов в Репозитории</td>
-    <td>...</td>
+    <td>Получаешь список Админов, а потом вычисляешь его длину</td>
   </tr>
   <tr>
-    <td>POST</td>
+    <td>PUT</td>
     <td>Создание нового элемента в справочнике Личности</td>
-    <td>...</td>
+    <td>
+        <em>http://< host >/persons/< name ></em><br>
+        возвратит:<br>
+        <em>< ID ></em>
+    </td>
   </tr>
   <tr>
-    <td>POST</td>
+    <td>PUT</td>
     <td>Создание нового элемента в справочнике Ключевые слова для Личности PersonID</td>
-    <td>...</td>
+    <td>
+        <em>http://< host >/keywords/< PersonID >/< keyword ></em><br>
+        возвратит:<br>
+        <em>< keyword_ID ></em>
+    </td>
   </tr>
   <tr>
-    <td>POST</td>
+    <td>PUT</td>
     <td>Создание нового эдемента в справочнике Сайты</td>
-    <td>...</td>
+    <td>
+        <em>http://< host >/sites/< name ></em><br>
+        возвратит:<br>
+        <em>< ID ></em>
+    </td>
   </tr>
   <tr>
-    <td>POST</td>
+    <td>PUT</td>
     <td>Создание нового эдемента в справочнике Пользователи</td>
     <td>...</td>
   </tr>
   <tr>
-    <td>POST</td>
+    <td>PUT</td>
     <td>Создание нового эдемента в справочнике Админы</td>
     <td>...</td>
   </tr>
   <tr>
-    <td>PUT</td>
+    <td>POST</td>
     <td>Обновление элемента по ID в справочнике Личности</td>
-    <td>...</td>
+    <td>
+        <em>http://< host >/persons/< ID >/< name ></em><br> 
+        возвратит:<br>
+        <em>null</em>
+    </td>
   </tr>
   <tr>
     <td>PUT</td>
     <td>Обновление элемента по ID в справочнике Ключевые слова</td>
-    <td>...</td>
+    <td>
+        <em>http://< host >/keywords/< ID >/< PersonID >/< keyword ></em><br> 
+        возвратит:<br>
+        <em>null</em>
+    </td>
   </tr>
   <tr>
     <td>PUT</td>
     <td>Обновление элемента по ID в справочнике Сайты</td>
-    <td>...</td>
+    <td>
+        <em>http://< host >/sites/< ID >/< name ></em><br> 
+        возвратит:<br>
+        <em>null</em>
+    </td>
   </tr>
   <tr>
     <td>PUT</td>
@@ -144,42 +207,55 @@
   <tr>
     <td>DELETE</td>
     <td>Удаление элемента по ID в справочнике Личности</td>
-    <td>...</td>
+    <td>
+        <em>http://< host >/persons/< ID ></em><br>
+        возвратит:<br>
+        <em>null</em>
+    </td>
   </tr>
   <tr>
     <td>DELETE</td>
     <td>Удаление элемента по ID в справочнике Ключевые слова</td>
-    <td>...</td>
+    <td>
+        <em>http://< host >/keywords/< ID ></em><br>
+        возвратит:<br>
+        <em>null</em>
+    </td>
   </tr>
   <tr>
     <td>DELETE</td>
     <td>Удаление элемента по ID в справочнике Сайты</td>
-    <td>...</td>
+    <td>
+        <em>http://< host >/sites/< ID ></em><br>
+        возвратит:<br>
+        <em>null</em>
+    </td>
   </tr>
-  <tr>
-    <td>DELETE</td>
-    <td>Удаление элемента по ID в справочнике Пользователи</td>
-    <td>...</td>
-  </tr>
-  <tr>
-    <td>DELETE</td>
-    <td>Удаление элемента по ID в справочнике Админы</td>
-    <td>...</td>
-  </tr>
-  <tr>
     <td>DELETE</td>
     <td>Удаление всех элементов в справочнике Личности</td>
-    <td>...</td>
+    <td>
+        <em>http://< host >/persons</em><br>
+        возвратит:<br>
+        <em>null</em>
+    </td>
   </tr>
   <tr>
     <td>DELETE</td>
     <td>Удаление всех элементов в справочнике Ключевые слова</td>
-    <td>...</td>
+    <td>
+        <em>http://< host >/keywords</em><br>
+        возвратит:<br>
+        <em>null</em>
+    </td>
   </tr>
   <tr>
     <td>DELETE</td>
     <td>Удаление всех элементов в справочнике Сайты</td>
-    <td>...</td>
+    <td>
+        <em>http://< host >/sites</em><br>
+        возвратит:<br>
+        <em>null</em>
+    </td>
   </tr>
   <tr>
     <td>DELETE</td>
@@ -197,7 +273,7 @@
 
     public void AddPerson(Person person);       // добавляем Личность
     Person getPersonById(int id);               // получаем Личность по id
-    Person getPersonByName(String name);        // получаем Личность по Имени
+    Person getPersonByname(String name);        // получаем Личность по Имени
     List getAllPersons();                       // получаем список всех Личностей
     int getPersonsCount();                      // получаем количество Личностей в Репозитории
     int updatePerson(Person person);            // обновляем данные по Личности
