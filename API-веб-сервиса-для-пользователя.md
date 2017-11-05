@@ -2,9 +2,9 @@
 ***
 <table>
   <tr>
-    <td widtn="5%" align="center"><h2>Метод</h2></td>
-    <td widtn="30%" align="center"><h2>Действие</h2></td>  
-    <td widtn="65%" align="center"><h2>Пример</h2></td>
+    <td width="5%" align="center"><h2>Метод</h2></td>
+    <td width="30%" align="center"><h2>Действие</h2></td>  
+    <td width="65%" align="center"><h2>Пример</h2></td>
   </tr>
   <tr>
     <td>GET</td>
