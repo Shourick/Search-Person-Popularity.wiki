@@ -3,8 +3,8 @@
 <table>
   <tr>
     <td align="center" width="5%"><h2>Метод</h2></td>
-    <td align="center" width="15%"><h2>Действие</h2></td>  
-    <td align="center" width="80%"><h2>Пример</h2></td>
+    <td align="center" width="10%"><h2>Действие</h2></td>  
+    <td align="center" width="85%"><h2>Пример</h2></td>
   </tr>
   <tr>
     <td>GET</td>
