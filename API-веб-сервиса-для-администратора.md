@@ -3,8 +3,8 @@
 <table>
   <tr>
     <td align="center" width="5%"><h2>Метод</h2></td>
-    <td align="center" width="30%"><h2>Действие</h2></td>  
-    <td align="center" width="65%"><h2>Пример</h2></td>
+    <td align="center" width="20%"><h2>Действие</h2></td>  
+    <td align="center" width="75%"><h2>Пример</h2></td>
   </tr>
   <tr>
     <td>GET</td>
@@ -285,15 +285,6 @@
     <td>Удаление элемента по Login в справочнике Пользователи/Админы</td>
     <td>
         <em>http://< host >/users/< Login ></em><br>
-        возвратит:<br>
-        <em>null</em>
-    </td>
-  </tr>
-  <tr>
-    <td>DELETE</td>
-    <td>Удаление элемента по ID в справочнике Пользователи/Админы</td>
-    <td>
-        <em>http://< host >/users/< ID ></em><br>
         возвратит:<br>
         <em>null</em>
     </td>
