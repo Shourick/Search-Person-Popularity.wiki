@@ -186,7 +186,7 @@
     <td>PUT</td>
     <td>Создание нового эдемента в справочнике Пользователи/Админы</td>
     <td>
-        <em>http://< host >/users//< login >&< name >&< admin >&< password ></em><br>
+        <em>http://< host >/users/< login >&< name >&< admin >&< password ></em><br>
         admin:<br>
           1 - админ;<br>
           0 - пользователь<br>
