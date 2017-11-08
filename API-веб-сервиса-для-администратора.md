@@ -87,23 +87,48 @@
     <td>GET</td>
     <td>Получение списка всех Пользователей</td>
     <td>
-    ...
+        <em>http://< host >/users/admin/0</em><br>
+        возвратит:<br>
+        <em>[<br>
+              {'id': < ID_1 >, 'login': < Login_1 >, 'name': < name_1>}<br>
+              {'id': < ID_2 >, 'login': < Login_2 >, 'name': < name_2>}<br>
+              ...<br>
+              {'id': < ID_n >, 'login': < Login_n >, 'name': < name_n>}
+        </em>
     </td>
   </tr>
   <tr>
     <td>GET</td>
     <td>Получение списка всех Админов</td>
-    <td>...</td>
+    <td>
+        <em>http://< host >/users/admin/1</em><br>
+        возвратит:<br>
+        <em>[<br>
+              {'id': < ID_1 >, 'login': < Login_1 >, 'name': < name_1>}<br>
+              {'id': < ID_2 >, 'login': < Login_2 >, 'name': < name_2>}<br>
+              ...<br>
+              {'id': < ID_n >, 'login': < Login_n >, 'name': < name_n>}<br>
+            ]
+        </em>
+    </td>
   </tr>
   <tr>
     <td>GET</td>
-    <td>Получение Пользователя по его ID</td>
-    <td>...</td>
+    <td>Получение Пользователя или Админа по его ID</td>
+    <td>
+        <em>http://< host >/users/< ID ></em><br>
+        возвратит:<br>
+        <em>[ {'id': < ID >, 'login': < Login >, 'name': < name>} ]</em>
+    </td>
   </tr>
   <tr>
     <td>GET</td>
-    <td>Получение Админа по его ID</td>
-    <td>...</td>
+    <td>Получение Пользователя или Админа по его Login</td>
+    <td>
+        <em>http://< host >/users/< Login ></em><br>
+        возвратит:<br>
+        <em>[ {'id': < ID >, 'login': < Login >, 'name': < name>} ]</em>
+    </td>
   </tr>
   <tr>
     <td>Реализация на клиенте</td>
@@ -159,13 +184,15 @@
   </tr>
   <tr>
     <td>PUT</td>
-    <td>Создание нового эдемента в справочнике Пользователи</td>
-    <td>...</td>
-  </tr>
-  <tr>
-    <td>PUT</td>
-    <td>Создание нового эдемента в справочнике Админы</td>
-    <td>...</td>
+    <td>Создание нового эдемента в справочнике Пользователи/Админы</td>
+    <td>
+        <em>http://< host >/users//< login >&< name >&< admin >&< password ></em><br>
+        admin:<br>
+          1 - админ;<br>
+          0 - пользователь<br>
+        возвратит:<br>
+        <em>< ID ></em>
+    </td>
   </tr>
   <tr>
     <td>POST</td>
@@ -196,13 +223,26 @@
   </tr>
   <tr>
     <td>PUT</td>
-    <td>Обновление элемента по ID в справочнике Пользователи</td>
-    <td>...</td>
+    <td>Обновление элемента по ID в справочнике Пользователи/Админы</td>
+    <td>
+        <em>http://< host >/users/< ID >&< name >&< admin ></em><br>
+        <em>http://< host >/users/< ID >&< name ></em><br>
+        <em>http://< host >/users/< ID >&< admin ></em><br>
+        admin:<br>
+          1 - админ;<br>
+          0 - пользователь<br>
+        возвратит:<br>
+        <em>null</em>
+    </td>
   </tr>
   <tr>
     <td>PUT</td>
-    <td>Обновление элемента по ID в справочнике Админы</td>
-    <td>...</td>
+    <td>Обновление пароля по ID для элемента в справочнике Пользователи/Админы</td>
+    <td>
+        <em>http://< host >/users/password/< ID >&< password ></em><br>
+        возвратит:<br>
+        <em>null</em>
+    </td>
   </tr>
   <tr>
     <td>DELETE</td>
@@ -227,6 +267,33 @@
     <td>Удаление элемента по ID в справочнике Сайты</td>
     <td>
         <em>http://< host >/sites/< ID ></em><br>
+        возвратит:<br>
+        <em>null</em>
+    </td>
+  </tr>
+  <tr>
+    <td>DELETE</td>
+    <td>Удаление элемента по ID в справочнике Пользователи/Админы</td>
+    <td>
+        <em>http://< host >/users/< ID ></em><br>
+        возвратит:<br>
+        <em>null</em>
+    </td>
+  </tr>
+  <tr>
+    <td>DELETE</td>
+    <td>Удаление элемента по Login в справочнике Пользователи/Админы</td>
+    <td>
+        <em>http://< host >/users/< Login ></em><br>
+        возвратит:<br>
+        <em>null</em>
+    </td>
+  </tr>
+  <tr>
+    <td>DELETE</td>
+    <td>Удаление элемента по ID в справочнике Пользователи/Админы</td>
+    <td>
+        <em>http://< host >/users/< ID ></em><br>
         возвратит:<br>
         <em>null</em>
     </td>
@@ -257,15 +324,32 @@
         <em>null</em>
     </td>
   </tr>
-  <tr>
+    <tr>
     <td>DELETE</td>
-    <td>Удаление всех элементов в справочнике Пользователи</td>
-    <td>...</td>
+    <td>Удаление всех админов в справочнике Пользователи/Админы</td>
+    <td>
+        <em>http://< host >/users/1</em><br>
+        возвратит:<br>
+        <em>null</em>
+    </td>
   </tr>
   <tr>
     <td>DELETE</td>
-    <td>Удаление всех элементов в справочнике Админы</td>
-    <td>...</td>
+    <td>Удаление всех пользователей (не админов) в справочнике Пользователи/Админы</td>
+    <td>
+        <em>http://< host >/users/0</em><br>
+        возвратит:<br>
+        <em>null</em>
+    </td>
+  </tr>
+  <tr>
+    <td>DELETE</td>
+    <td>Удаление всех элементов в справочнике Пользователи/Админы</td>
+    <td>
+        <em>http://< host >/users</em><br>
+        возвратит:<br>
+        <em>null</em>
+    </td>
   </tr>
 </table>
 
