@@ -95,7 +95,7 @@
     <td>
         <em>http://< host >/keywords/< ID ></em><br>
         возвратит:<br>
-        <em>{'id': < ID >, 'name': < keyword >, 'person_id': < PersonID >}</em>
+        <em>[{'id': < ID >, 'name': < keyword >, 'person_id': < PersonID >}]</em>
     </td>
   </tr>
   <tr>
