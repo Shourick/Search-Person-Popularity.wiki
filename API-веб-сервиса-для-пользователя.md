@@ -12,7 +12,12 @@
     <td>
         <em>http://< host >/persons</em><br>
         возвратит:<br>
-        <em>[< name_1 >, < name_2 >, ..., < name_n >]</em>
+        <em>[<br>
+             {'id': < ID1 >, 'name': < Name_1 >}<br>
+             {'id': < ID2 >, 'name': < Name_2 >}<br>
+             ...<br>
+             {'id': < IDn >, 'name': < Name_n >}<br>
+            ]</em>
     </td>
   </tr>
   <tr>
@@ -21,7 +26,12 @@
     <td>
         <em>http://< host >/sites</em><br>
         возвратит:<br>
-        <em>[< name_1 >, < name_2 >, ..., < name_n >]</em>
+        <em>[<br>
+             {'id': < ID1 >, 'name': < Name_1 >}<br>
+             {'id': < ID2 >, 'name': < Name_2 >}<br>
+             ...<br>
+             {'id': < IDn >, 'name': < Name_n >}<br>
+            ]</em>
     </td>
   </tr>
   <tr>
