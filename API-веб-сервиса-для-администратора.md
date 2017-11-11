@@ -12,7 +12,12 @@
     <td>
         <em>http://< host >/persons</em><br>
         возвратит:<br>
-        <em>[< name_1 >, < name_2 >, ..., < name_n >]</em>
+        <em>[<br>
+             {'id': < ID1 >, 'name': < Name_1 >}<br>
+             {'id': < ID2 >, 'name': < Name_2 >}<br>
+             ...<br>
+             {'id': < IDn >, 'name': < Name_n >}<br>
+            ]</em>
     </td>
   </tr>
   <tr>
@@ -21,7 +26,7 @@
     <td>
         <em>http://< host >/persons/< person_id ></em><br>
         возвратит:<br>
-        <em>[< name >]</em>
+        <em>[{'id': < ID >, 'name': < Name >}]</em>
     </td>
   </tr>
   <tr>
@@ -30,7 +35,7 @@
     <td>
         <em>http://< host >/persons/< name ></em><br>
         возвратит:<br>
-        <em>[< ID >]</em>
+        <em>[{'id': < ID >, 'name': < Name >}]</em>
     </td>
   </tr>
   <tr>
@@ -39,7 +44,12 @@
     <td>
         <em>http://< host >/sites</em><br>
         возвратит:<br>
-        <em>[< name_1 >, < name_2 >, ..., < name_n >]</em>
+        <em>[<br>
+             {'id': < ID1 >, 'name': < Name_1 >}<br>
+             {'id': < ID2 >, 'name': < Name_2 >}<br>
+             ...<br>
+             {'id': < IDn >, 'name': < Name_n >}<br>
+            ]</em>
     </td>
   </tr>
   <tr>
@@ -57,12 +67,12 @@
     <td>
         <em>http://< host >/keywords</em><br>
         возвратит:<br>
-        <em>{<br>
-          < name_1 >: [< keyword_1_1 >, < keyword_1_2 >, ... , < keyword_1_n >],<br>
-          < name_2 >: [< keyword_2_1 >, < keyword_2_2 >, ... , < keyword_2_n >],<br>
-          ...<br>
-          < name_n >: [< keyword_n_1 >, < keyword_n_2 >, ... , < keyword_n_n >]<br>
-          }</em>
+        <em>[<br>
+              {'id': < ID1 >, 'name': < keyword_1 >, 'person_id': < PersonID_1 >},<br>
+              {'id': < ID2 >, 'name': < keyword_2 >, 'person_id': < PersonID_2 >},<br>
+              ...<br>
+              {'id': < IDn >, 'name': < keyword_n >, 'person_id': < PersonID_n >},<br>
+          ]</em>
     </td>
   </tr>
   <tr>
@@ -71,7 +81,12 @@
     <td>
         <em>http://< host >//keywords/person/< PersonID ></em><br>
         возвратит:<br>
-        <em>[< keyword_id_1 >, < keyword_id_2 >, ... , < keyword_id_n >]</em>
+        <em>[<br>
+              {'id': < ID1 >, 'name': < keyword_1 >, 'person_id': < PersonID >},<br>
+              {'id': < ID2 >, 'name': < keyword_2 >, 'person_id': < PersonID >},<br>
+              ...<br>
+              {'id': < IDn >, 'name': < keyword_n >, 'person_id': < PersonID >},<br>
+          ]</em>
     </td>
   </tr>
   <tr>
@@ -80,7 +95,7 @@
     <td>
         <em>http://< host >/keywords/< ID ></em><br>
         возвратит:<br>
-        <em>[< keyword >]</em>
+        <em>{'id': < ID >, 'name': < keyword >, 'person_id': < PersonID >}</em>
     </td>
   </tr>
   <tr>
