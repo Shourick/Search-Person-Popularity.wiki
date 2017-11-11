@@ -58,7 +58,7 @@
     <td>
         <em>http://< host >/sites/< ID ></em><br>
         возвратит:<br>
-        <em>[< name >]</em>
+        <em>[{'id': < ID >, 'name': < Name >}]</em>
     </td>
   </tr>
   <tr>
