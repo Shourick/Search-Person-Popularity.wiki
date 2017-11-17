@@ -219,7 +219,7 @@
     </td>
   </tr>
   <tr>
-    <td>PUT</td>
+    <td>POST</td>
     <td>Обновление элемента по ID в справочнике Ключевые слова</td>
     <td>
         <em>http://< host >/keywords/< ID >/< PersonID >/< keyword ></em><br> 
@@ -228,7 +228,7 @@
     </td>
   </tr>
   <tr>
-    <td>PUT</td>
+    <td>POST</td>
     <td>Обновление элемента по ID в справочнике Сайты</td>
     <td>
         <em>http://< host >/sites/< ID >/< name ></em><br> 
@@ -237,7 +237,7 @@
     </td>
   </tr>
   <tr>
-    <td>PUT</td>
+    <td>POST</td>
     <td>Обновление элемента по ID в справочнике Пользователи/Админы</td>
     <td>
         <em>http://< host >/users/< ID >&< name >&< admin ></em><br>
@@ -251,7 +251,7 @@
     </td>
   </tr>
   <tr>
-    <td>PUT</td>
+    <td>POST</td>
     <td>Обновление пароля по ID для элемента в справочнике Пользователи/Админы</td>
     <td>
         <em>http://< host >/users/password/< ID >&< password ></em><br>
