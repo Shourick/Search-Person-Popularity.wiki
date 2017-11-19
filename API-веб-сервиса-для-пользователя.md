@@ -40,7 +40,11 @@
     <td>
         <em>http://< host >/rank/< PersonID >/< SiteID ></em><br>
         возвратит:<br>
-        <em>< int:rank ></em>
+        <em>
+            [<br>
+             {'person': < int:person_id >, 'site': < int:site_id >, 'rank': < int:rank >}<br>
+            ]
+        </em>
     </td>
   </tr>
   <tr>
@@ -50,7 +54,11 @@
         <em>http://< host >/rank/< PersonID >/< SiteID >/< Date ></em><br>
         Date: yyyy-mm-dd<br>
         возвратит:<br>
-        <em>< int:rank ></em>
+        <em>
+            [<br>
+             {'person': < int:person_id >, 'site': < int:site_id >, 'rank': < int:rank >}<br>
+            ]
+        </em>
     </td>
   </tr>
   <tr>
@@ -60,7 +68,11 @@
         <em>http://< host >/rank/< PersonID >/< SiteID >/< StartDate >&< EndDate ></em><br>
         StartDate, EndDate: yyyy-mm-dd<br>
         возвратит:<br>
-        <em>< int:rank ></em>
+        <em>
+            [<br>
+             {'person': < int:person_id >, 'site': < int:site_id >, 'rank': < int:rank >}<br>
+            ]
+        </em>
     </td>
   </tr>
 </table>
