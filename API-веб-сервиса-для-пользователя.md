@@ -49,6 +49,47 @@
   </tr>
   <tr>
     <td>GET</td>
+    <td>Получение количества упоминаний личности PersonID на всех сайтах</td>
+    <td>
+        <em>http://< host >/rank/< PersonID ></em><br>
+        возвратит:<br>
+        <em>
+            [<br>
+             {'person': < int:person_id >, 'site': < int:site_id_1 >, 'rank': < int:rank_1 >},<br>
+             {'person': < int:person_id >, 'site': < int:site_id_2 >, 'rank': < int:rank_2 >},<br>
+              ...
+             {'person': < int:person_id >, 'site': < int:site_id_n >, 'rank': < int:rank_n >}<br>
+            ]
+        </em>
+    </td>
+  </tr> 
+  <tr>
+    <td>GET</td>
+    <td>Получение количества упоминаний всех личностей на всех сайтах</td>
+    <td>
+        <em>http://< host >/rank</em><br>
+        возвратит:<br>
+        <em>
+            [<br>
+             {'person': < int:person_id_1 >, 'site': < int:site_id_1 >, 'rank': < int:rank_1 >},<br>
+             {'person': < int:person_id_1 >, 'site': < int:site_id_2 >, 'rank': < int:rank_2 >},<br>
+              ...
+             {'person': < int:person_id_1 >, 'site': < int:site_id_n >, 'rank': < int:rank_n >},<br>
+             {'person': < int:person_id_2 >, 'site': < int:site_id_1 >, 'rank': < int:rank_1 >},<br>
+             {'person': < int:person_id_2 >, 'site': < int:site_id_2 >, 'rank': < int:rank_2 >},<br>
+              ...
+             {'person': < int:person_id_2 >, 'site': < int:site_id_n >, 'rank': < int:rank_n >},<br>
+              ...
+             {'person': < int:person_id_n >, 'site': < int:site_id_1 >, 'rank': < int:rank_1 >},<br>
+             {'person': < int:person_id_n >, 'site': < int:site_id_2 >, 'rank': < int:rank_2 >},<br>
+              ...
+             {'person': < int:person_id_n >, 'site': < int:site_id_n >, 'rank': < int:rank_n >}<br>
+            ]
+        </em>
+    </td>
+  </tr>
+  <tr>
+    <td>GET</td>
     <td>Получение количества страниц, созданных за дату Date, с упоминанием личности PersonID на сайте SiteID</td>
     <td>
         <em>http://< host >/rank/< PersonID >/< SiteID >/< Date ></em><br>
