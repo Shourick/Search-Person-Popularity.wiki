@@ -71,19 +71,19 @@
         возвратит:<br>
         <em>
             [<br>
-             {'person': < int:person_id_1 >, 'site': < int:site_id_1 >, 'rank': < int:rank_1 >},<br>
-             {'person': < int:person_id_1 >, 'site': < int:site_id_2 >, 'rank': < int:rank_2 >},<br>
+             {'person': < int:person_id_1 >, 'site': < int:site_id_1 >, 'rank': < int:rank_11 >},<br>
+             {'person': < int:person_id_1 >, 'site': < int:site_id_2 >, 'rank': < int:rank_12 >},<br>
               ...
-             {'person': < int:person_id_1 >, 'site': < int:site_id_n >, 'rank': < int:rank_n >},<br>
-             {'person': < int:person_id_2 >, 'site': < int:site_id_1 >, 'rank': < int:rank_1 >},<br>
-             {'person': < int:person_id_2 >, 'site': < int:site_id_2 >, 'rank': < int:rank_2 >},<br>
+             {'person': < int:person_id_1 >, 'site': < int:site_id_n >, 'rank': < int:rank_1n >},<br>
+             {'person': < int:person_id_2 >, 'site': < int:site_id_1 >, 'rank': < int:rank_21 >},<br>
+             {'person': < int:person_id_2 >, 'site': < int:site_id_2 >, 'rank': < int:rank_22 >},<br>
               ...
-             {'person': < int:person_id_2 >, 'site': < int:site_id_n >, 'rank': < int:rank_n >},<br>
+             {'person': < int:person_id_2 >, 'site': < int:site_id_n >, 'rank': < int:rank_2n >},<br>
               ...
-             {'person': < int:person_id_n >, 'site': < int:site_id_1 >, 'rank': < int:rank_1 >},<br>
-             {'person': < int:person_id_n >, 'site': < int:site_id_2 >, 'rank': < int:rank_2 >},<br>
+             {'person': < int:person_id_m >, 'site': < int:site_id_1 >, 'rank': < int:rank_m1 >},<br>
+             {'person': < int:person_id_m >, 'site': < int:site_id_2 >, 'rank': < int:rank_m2 >},<br>
               ...
-             {'person': < int:person_id_n >, 'site': < int:site_id_n >, 'rank': < int:rank_n >}<br>
+             {'person': < int:person_id_m >, 'site': < int:site_id_n >, 'rank': < int:rank_mn >}<br>
             ]
         </em>
     </td>
